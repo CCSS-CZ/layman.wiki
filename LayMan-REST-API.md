@@ -1,0 +1,1 @@
+LayMan REST API is available as a [Google document](https://docs.google.com/document/d/1riv5nUIPkJF1hk9cAfevtTWjJVZ02TSFg_M7J3Dt48M/edit)
