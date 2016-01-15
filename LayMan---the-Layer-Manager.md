@@ -1,5 +1,3 @@
-## LayMan - The Layer Manager 
-
 **Upload, publish and secure your geodata easily**
 
 When geodata goes public, several steps are needed: Upload the data to the server, import the data into the database, publish the data through some kind of map server, and, if needed, configure the access rights so only the users with the proper priviliies can display the data. LayMan - the Layer Manager - sorts it out for you. 
