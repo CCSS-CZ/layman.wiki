@@ -3,15 +3,18 @@ LayMan is not a standalone application. It is a publishing tool that is supposed
 The role of LayMan in the Geoportal is shown on this diagram:
 
 ![LayMan in Geoportal](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan%20in%20CCSS%20Geoportal.png)
+([image source](https://docs.google.com/drawings/d/1nP61fC1KFre7zcjfQ7wjqcPi8Eic1Eyg1f6t11izDbc/edit))
 
 LayMan consists of two parts: Server (Python) and Client (JavaScript). The server part can run independently, it communicates with the world through the [LayMan REST API](https://github.com/CCSS-CZ/layman/wiki/LayMan-REST-API). LayMan Client is a web GUI that implements the API.
 
 The publication process is shown on the following diagram:
 ![Publication process](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan%20-%20Publication%20Process.png)
+([image source]https://docs.google.com/drawings/d/1kjTwqS5NapvYhD0nemlJG5TjOgrIn7v5q5QjISqi1io/edit))
 LayMan Client sends (1) the request to the Server, accompanied with JSESSIONID that is then verified (2) with Liferay. A file to be published is uploaded (3) from the user's computer to server filesystem. Upon a clicking the 'Publish' button, the file is imported (4) into the database, metadata record is created (5) in the Catalogue and a layer is created (6) in GeoServer based on the table in PostGIS. That is true for vectors - raster files are not stored in the database, but they are copied into the GeoServer data directory instead. Any other client implementing LayMan REST API can be used to trigger (1) the whole process - on the diagram above it is a [HALE](http://www.dhpanel.eu/) data harmonisation tool. 
 
 The Server class diagram is shown on the following picture:
 ![Class diagram](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan%20Server%20-%20Class%20Diagram.png)
+([image source](https://docs.google.com/drawings/d/1nWsmU6Q8Jo0zN1JT0M2PoICZ5U5suCifH0gtAfcdQOs/edit))
 
 So far for basic understanding. More details are shown on the following three pictures:
 
