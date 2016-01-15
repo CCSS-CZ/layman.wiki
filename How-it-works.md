@@ -6,6 +6,8 @@ The role of LayMan in the Geoportal is shown on this diagram:
 
 LayMan consists of two parts: Server (Python) and Client (JavaScript). The server part can run independently, it communicates with the world through the [LayMan REST API](https://github.com/CCSS-CZ/layman/wiki/LayMan-REST-API). LayMan Client is a web GUI that implements the API.
 
+The publication process is shown on the following diagram:
 ![Publication process](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan%20-%20Publication%20Process.png)
+LayMan Client sends (1) the request to the Server, accompanied with JSESSIONID that is then verified (2) with Liferay. A file to be published is uploaded (3) from the user's computer to server filesystem. Upon a clicking the 'Publish' button, the file is imported (4) into the database, metadata record is created (5) in the Catalogue and a layer is created (6) in GeoServer based on the table in PostGIS. That is true for vectors - raster files are not stored in the database, but they are copied into the GeoServer data directory instead.
 
 ![Class diagram](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan%20Server%20-%20Class%20Diagram.png)
