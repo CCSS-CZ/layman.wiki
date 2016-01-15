@@ -13,8 +13,13 @@ LayMan Client sends (1) the request to the Server, accompanied with JSESSIONID t
 The Server class diagram is shown on the following picture:
 ![Class diagram](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan%20Server%20-%20Class%20Diagram.png)
 
-The details of access control during the publishing process are shown on the following diagram:
+So far for basic understanding. More details are shown on the following three pictures:
+
+The details of access control during the publishing process:
 ![Access Control - write](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan-%20Access%20Control%20-%20Write.png)
 
 Once the layer is published, we want to see it on the map. Access control upon a read request is shown below:
 ![Access Control - read](https://github.com/CCSS-CZ/layman/blob/master/diagrams/LayMan-%20Access%20Control%20-%20Read.png)
+
+And finally an overall diagram with some more details of access control:
+![Access Control](https://github.com/CCSS-CZ/layman/blob/master/diagrams/Access%20Control.png)
